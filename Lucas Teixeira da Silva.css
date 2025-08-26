@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Minha Primeira Pagina</title>
+</head>
+<body>
+    <p style="color:blue"
+    <h1>Ainda irei ser um grande programador</h1>
+    <p style="color:red"
+    <p>Dragon ball Z.</p>
+    <a href="https://pt.wikipedia.org/wiki/Dragon_Ball">Visite a wikipedia</a>
+<img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVVW-cR71IHqxL5C9vdQCwAjYM1FPtM-w4EizhZGX_kPxfNKIaZSxKtGzJTL30HguCCpkKi4kRVz7_2kKm-_xOwKIe5aUH0RR1r3ZbIp6-tBDY5lInl0OGOr1JmK9HNKU3_p04N5OwNYQo/s400/Todos+os+Personagens+de+Dragon+Ball.jpg" alt="Dragon ball z"
+
+<ul>
+    <p style="color:red"
+    <li>Goku</li>
+    <p style="color:green"
+    <li>Vegeta</li>
+</ul>
+<form>
+    <p style="color: orange;"
+    <label for="nome">Goku ou Vegeta</label>
+    <input type="nome" id="nome" name="email">
+    <button type="submit">Enviar</button>
+</form>
+
+</body>
+</html>
+
